@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How do I ? -- Manas Mahale</title>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
+    <link rel="manifest" href="./assets/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@manasmahale">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="How do I learn programming &amp; cheminformatics? — Manas Mahale">
+    <meta property="og:url" content="https://manasmahale.in/">
+    <meta property="og:image" content="https://manasmahale.in/assets/banner.jpeg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How do I learn programming &amp; cheminformatics? — Manas Mahale">
+    <meta name="twitter:image" content="https://manasmahale.in/assets/banner.jpeg">
+
+    <style>
+        body {
+            max-width: 50em;
+            margin: 2em 3em;
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, "URW Palladio L", serif;
+            line-height: 1.4;
+        }
+
+        h1 {
+            margin-bottom: 0.15em;
+        }
+
+        h2 {
+            margin-top: 1.4em;
+            margin-bottom: 0.4em;
+        }
+
+        li {
+            margin-bottom: 0.3em;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                margin: 1em;
+            }
+        }
+    </style>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TSDKY5VGKJ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TSDKY5VGKJ');
+    </script>
+</head>
+
+<body>
+
+    <h1>&ldquo;How do I&rdquo; </h1>
+    <p><a href="./index.html">Manas Mahale</a> | <a
+            href="https://thisweekincheminformatics.substack.com/subscribe">This Week In Cheminformatics</a> | <a
+            href="https://butwhyisthat.substack.com/">But why is that ?</a></p>
+    <hr>
+
+    <p>In case you are on this page, you&rsquo;ve probably asked me the same question I keep getting.</p>
+
+    <h2>On programming</h2>
+
+    <p>To be productive quickly, learn <a href="https://www.python.org/">Python</a>.</p>
+
+    <ul>
+        <li><a href="https://python.swaroopch.com/"><i>A Byte of Python</i></a> by Swaroop C H is a nice starter.</li>
+        <li>Read the <a href="https://docs.python.org/3/">python.org documentation</a>&mdash;it&rsquo;s easy to
+            understand and exhaustive for the most part.</li>
+        <li>Once you understand more or less how things work, start creating things that you might want. It could be
+            completely stupid and tiny and not useful to anyone else; all that matters is that it&rsquo;s something you
+            want (start with CLIs, writing to files, API calls to fun services like <a
+                href="https://api.nasa.gov/">api.nasa.gov</a>, &hellip;).</li>
+    </ul>
+
+    <p>
+        I&rsquo;d recommend not using classes too much. For most small projects it&rsquo;s unnecessary and completely
+        pointless&mdash;and well, I was not the biggest fan of OOP till <a
+            href="https://gigamonkeys.com/book/object-reorientation-generic-functions.html">CLOS</a>, but that&rsquo;s
+        another story.
+    </p>
+
+    <p>
+        Once you are comfortable with the language, and maybe slightly before it, check out the libraries. The best way
+        to do this is to think of a problem, figure out what you need, and just google it. <a
+            href="https://pypi.org/">PyPI</a> is a treasure trove of cool stuff.
+    </p>
+
+    <p>
+        If you are studying at university level, consider taking introductory programming classes if being bound by
+        exam and time helps you focus better. At least for me, that would <b>not</b> be the way to do it. It took me ~3
+        years before I found things to be obvious and easy in Python and these courses would have crushed my spirit. But
+        then again I was only 13 then.
+    </p>
+
+    <h2>On cheminformatics</h2>
+
+    <p>
+        I&rsquo;m guessing you are here for cheminformatics, so while I could lead you to millions of links at once,
+        other than the obvious <a href="https://www.rdkit.org/">RDKit</a>, <a href="https://openbabel.org/">Open
+            Babel</a>, <a href="https://cdk.github.io/">CDK</a>, <a
+            href="http://www.dalkescientific.com/writings/">Andrew Dalke</a>, <a
+            href="https://iwatobipen.wordpress.com/">iwatobipen</a>, <a
+            href="https://greglandrum.github.io/rdkit-blog/">Greg Landrum</a>, <a
+            href="https://depth-first.com/articles/">Depth-First</a>, <a
+            href="https://nextmovesoftware.com/blog/">NextMove</a>, <a
+            href="https://www.daylight.com/dayhtml/doc/theory/">Daylight</a>, <a
+            href="https://chem-bla-ics.linkedchemistry.info/">chem-bla-ics</a>, <a
+            href="https://www.blopig.com/blog/">OPIG</a>, <a href="https://www.rowansci.com/blog">Rowan</a>, <a
+            href="https://patwalters.github.io/year-archive/">Pat Walters</a>, <a
+            href="https://cheminf.uni-jena.de/blog/">Uni Jena</a>, <a
+            href="https://macinchem.org/2023/11/22/an-interesting-cheminformatics-blog/">Macs in Chemistry</a>, <a
+            href="https://openadmet.org/blog/">OpenADMET</a>, <a
+            href="https://www.drugdiscovery.net/">DrugDiscovery.net</a>, <a
+            href="https://www.cheminformania.com/">Cheminformania</a>, and many more that I&rsquo;m missing (please let
+        me know the obvious ones I&rsquo;m missing so I can update this):
+    </p>
+
+    <ul>
+        <li><b>Getting started:</b> read the famous books like Varnek&rsquo;s <a
+                href="https://www.wiley.com/en-gb/shop/general-chemistry/tutorials-in-chemoinformatics-p-9781119137962"><i>Tutorials
+                    in Chemoinformatics</i></a>, Jean-Loup Faulon &amp; Andreas Bender&rsquo;s <a
+                href="https://www.routledge.com/Handbook-of-Chemoinformatics-Algorithms/Faulon-Bender/p/book/9781420082920"><i>Handbook
+                    of Chemoinformatics Algorithms</i></a>, or Rajarshi Guha &amp; Andreas Bender&rsquo;s <a
+                href="https://www.wiley.com/en-us/shop/general-chemistry/computational-approaches-in-cheminformatics-and-bioinformatics-p-9780470384411"><i>Computational
+                    Approaches in Cheminformatics and Bioinformatics</i></a>.</li>
+        <li><b>Want something right now?</b> <a
+                href="https://projects.volkamerlab.org/teachopencadd/index.html">TeachOpenCADD</a> is pretty sweet, and
+            then you can pick things up from reading the good old papers and reading source code.</li>
+    </ul>
+
+    <h2>More about &ldquo;learning programming&rdquo;</h2>
+
+    <p>
+        These are just my thoughts. Most people will tell you with good reason to simply go for C/C++/Rust &hellip; or
+        whatever hype bs AI language like Blood &hellip; idc. These languages are great and highly performant, something
+        you&rsquo;ll never stop hearing about, but they never gave me the same pleasure as I get from Lisps, <a
+            href="https://aplwiki.com/">APL</a>, <a href="https://www.haskell.org/">Haskell</a>, or for that matter <a
+            href="https://julialang.org/">Julia</a>.
+    </p>
+
+    <p>
+        If you know nothing about CS, I&rsquo;d start with <a
+            href="https://web.mit.edu/6.001/6.037/sicp.pdf"><i>SICP</i></a> or David Touretzky&rsquo;s <a
+            href="https://www.cs.cmu.edu/~dst/LispBook/book.pdf"><i>Common Lisp: A Gentle Introduction to Symbolic
+                Computation</i></a>. These books and others (<a href="https://gigamonkeys.com/book/"><i>Practical
+                Common Lisp</i></a>, &hellip;) teach you Lisp or Scheme. <a href="https://racket-lang.org/">Racket</a>
+        is a good starting point also.
+    </p>
+
+    <p><b>Lisp is AWESOME.</b></p>
+
+    <p>So is APL (see my post on <a href="https://butwhyisthat.substack.com/p/ecfp">implementing ECFP in APL</a>).</p>
+
+    <p>
+        <a href="https://julialang.org/">Julia</a> is new, shiny, and ready to take over the world (well, so everyone
+        thought 5 years ago, but it&rsquo;s still great&mdash;it&rsquo;s just sad that people got too used to Python and
+        don&rsquo;t want to move/try anything else, but don&rsquo;t be like them, explore!).
+    </p>
+
+    <p>
+        Also don&rsquo;t feel that you shouldn&rsquo;t learn C/C++/Rust &hellip; I have hardcover books for each that I
+        treasure and I use them from time to time.
+    </p>
+
+    <p>
+        Read <a href="http://www-cs-faculty.stanford.edu/~knuth/">Knuth</a>, read <a
+            href="https://en.wikipedia.org/wiki/Haskell_Curry">Curry</a>, read <a
+            href="https://simon.peytonjones.org/haskell/">Simon Peyton Jones</a>, and Ken Thompson&rsquo;s <a
+            href="https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf"><i>Reflections
+                on Trusting Trust</i></a>. Beyond that, it&rsquo;s worth spending time with the people who shaped how we
+        even think about notation and abstraction: Kenneth Iverson&rsquo;s <a
+                                                                             href="https://keiapl.info/archive/"><i>Notation as a Tool of Thought</i></a>. Some other lovely reading material includes
+        John McCarthy&rsquo;s 1960 <a
+            href="https://www-formal.stanford.edu/jmc/recursive.pdf"><i>Recursive Functions of Symbolic
+                Expressions</i></a>, Guy
+        Steele&rsquo;s <a href="https://www.cs.virginia.edu/~evans/cs655/readings/steele.pdf"><i>Growing a
+                Language</i></a> (and his <a
+            href="https://research.scheme.org/lambda-papers/lambda-papers-ltu-opcode.html"><i>Lambda Papers</i></a> with
+        Sussman) pairs naturally with Peter Norvig&rsquo;s <a
+            href="https://github.com/norvig/paip-lisp"><i>Paradigms of Artificial Intelligence Programming</i></a> if
+        you want to see what serious, idiomatic Lisp looks like in the wild. On the functional side, John
+        Backus&rsquo;s <a href="https://dl.acm.org/doi/10.1145/359576.359579"><i>Can Programming Be Liberated from the
+                von Neumann Style?</i></a>, John Hughes&rsquo;s <a
+            href="https://www.semanticscholar.org/paper/Why-Functional-Programming-Matters-Hughes/08cd48058c372cbbeefc78073728817228391633"><i>Why
+                Functional Programming Matters</i></a>, and Philip Wadler&rsquo;s <a
+            href="https://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf"><i>Propositions
+                as Types</i></a> are all short enough to finish in an afternoon and dense enough to stick with you for
+        years. And whenever software starts feeling bloated and over-engineered, go read the <a
+            href="https://www.cs.utexas.edu/~EWD/">E.W. Dijkstra Archive</a>, Tony Hoare&rsquo;s <a
+            href="https://www.cs.ox.ac.uk/people/publications/type/Tony.Hoare.html"><i>The Emperor&rsquo;s Old
+                Clothes</i></a>, and Alan Kay&rsquo;s <a href="https://gist.github.com/1012287">note on what he actually
+            meant by OOP</a>.
+    </p>
+
+    <p>
+        Also learn algorithms because you need them and not from the canon directly&mdash;I&rsquo;ve found it useful to
+        do it in this order. Trying to learn algorithms or doing LeetCode &hellip; is grunt work, and something
+        you&rsquo;ll learn quickly is programmers hate grunt work.
+    </p>
+
+    <h2>More about &ldquo;cheminformatics&rdquo;</h2>
+
+    <ul>
+        <li>Join a lab.</li>
+        <li>Read loads of good papers (and Richard Hamming&rsquo;s <a
+                href="https://www.cs.virginia.edu/~robins/YouAndYourResearch.html"><i>You and Your Research</i></a>).
+        </li>
+        <li><a href="https://butwhyisthat.substack.com/p/slop">Avoid slop.</a></li>
+        <li>Read good code and patterns.</li>
+        <li>Ask good questions to people whose work you like&mdash;the community is kind and welcoming.</li>
+        <li>Go to conferences.</li>
+    </ul>
+
+    <hr>
+
+    <p>Last updated: 2026-12-31</p>
+
+</body>
+
+</html>
